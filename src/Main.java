@@ -70,7 +70,7 @@ public class Main {
         personal = personal + 94;
         var workTimeMore = personal * 8;
         System.out.println("Если в компании работает " +personal +" человек(а), то всего " +workTimeMore
-                +" часf(ов) работы может быть поделено между сотрудниками");
+                +" часа(ов) работы может быть поделено между сотрудниками");
 
     }
 
