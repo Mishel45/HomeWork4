@@ -66,12 +66,12 @@ public class Main {
         System.out.println("Задача 8");
         var workTime = 640;
         var personal = workTime / 8;
-        System.out.println("Всего работников в компании — " +personal +" xеловек");
+        System.out.println("Всего работников в компании — " +personal +" человек");
         personal = personal + 94;
         var workTimeMore = personal * 8;
         System.out.println("Если в компании работает " +personal +" человек(а), то всего " +workTimeMore
                 +" часа(ов) работы может быть поделено между сотрудниками");
-
+        System.out.println();
+        System.out.println("Вот теперь всё!!!");
     }
-
 }
